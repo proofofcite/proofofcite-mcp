@@ -2,20 +2,26 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.proofofcite/proofofcite-mcp",
   "title": "ProofOfCite AI Search & GEO Audit",
-  "description": "Live AI crawler, WAF 403, HTTP 402, Markdown for Agents, llms.txt & Query Fan-Out GEO audit MCP.",
+  "description": "Live AI crawler, WAF 403, HTTP 402, competitor compare, auto-patch & Query Fan-Out GEO MCP.",
   "repository": {
     "url": "https://github.com/proofofcite/proofofcite-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "proofofcite-mcp",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "transport": {
         "type": "stdio"
       }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://proofofcite.com/api/mcp"
     }
   ]
 }

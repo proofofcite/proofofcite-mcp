@@ -1,11 +1,11 @@
 {
   "name": "proofofcite-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "mcpName": "io.github.proofofcite/proofofcite-mcp",
-  "description": "Zero-dependency MCP server and Claude Code skill for live AI Search Visibility & Technical GEO audits (6 AI crawlers, Cloudflare WAF 403, HTTP 402 Pay Per Crawl, wire truncation, Markdown for Agents, /llms.txt DNS & 5-facet Query Fan-Out).",
+  "description": "Zero-dependency MCP server and Claude Code skill for live AI Search Visibility & Technical GEO audits, multi-domain competitor comparisons, merge-ready WAF/robots/JSON-LD/llms.txt patch generation, and 5-facet Query Fan-Out blueprints.",
   "type": "module",
   "bin": {
-    "proofofcite-mcp": "./proofofcite-mcp.mjs"
+    "proofofcite-mcp": "proofofcite-mcp.mjs"
   },
   "files": [
     "proofofcite-mcp.mjs",
@@ -36,7 +36,7 @@
   "homepage": "https://proofofcite.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/proofofcite/proofofcite-mcp.git"
+    "url": "git+https://github.com/proofofcite/proofofcite-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/proofofcite/proofofcite-mcp/issues"
