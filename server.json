@@ -1,7 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.proofofcite/proofofcite-mcp",
-  "description": "Live AI Search Visibility & Technical GEO MCP server: probes 6 AI crawlers, Cloudflare WAF 403, HTTP 402 Pay Per Crawl, wire-level HTML truncation, Markdown for Agents (Accept: text/markdown), /llms.txt DNS, and 5-facet Query Fan-Out checklists.",
+  "title": "ProofOfCite AI Search & GEO Audit",
+  "description": "Live AI crawler, WAF 403, HTTP 402, Markdown for Agents, llms.txt & Query Fan-Out GEO audit MCP.",
   "repository": {
     "url": "https://github.com/proofofcite/proofofcite-mcp",
     "source": "github"
